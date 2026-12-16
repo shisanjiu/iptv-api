@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-14 09:32:01,http://cdn5.163189.xyz/163189/cctv1$订阅源
+2026-12-16 12:39:29,http://cdn5.163189.xyz/163189/cctv1$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/cctv1$订阅源
@@ -14,6 +14,7 @@ CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
+CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
